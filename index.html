@@ -92,6 +92,8 @@
   .subtitle { margin: 0; color: var(--ink-soft); font-size: 15px; max-width: 70ch; }
   .meta { margin-top: 16px; font-size: 13px; color: var(--ink-mute); font-family: var(--font-mono); }
 
+  .compost-note { grid-column: 1 / -1; }
+
   /* Navigation */
   .tabs {
     display: flex; flex-wrap: wrap; align-items: center;
@@ -474,6 +476,11 @@
   .recipes-page .grieving-poem p { margin: 0; }
   .recipes-page .closing { margin-top: 24px; font-style: italic; color: var(--ink-soft); }
 
+  /* Poetic Preserves */
+  .recipes-page .verse { margin: 18px 0 32px; }
+  .recipes-page .verse p { margin: 0 0 1.4em; line-height: 1.8; }
+  .recipes-page h4.remix-title { font-size: 18px; margin: 26px 0 6px; }
+
   @media print {
     .tabs, .skip-link, nav { display: none; }
     [role="tabpanel"][hidden] { display: block !important; }
@@ -503,16 +510,20 @@
   <header class="site-header">
     <div>
       <h1><span lang="fr">Ici je sème, ce que mon cœur germe pour la Terre</span> <span class="title-en" lang="en">Here I sow what my heart brings forth for the Earth</span></h1>
-      <p class="meta">Andy Sabrina Guerrier (she/her/elle) · June–November 2026</p>
+      <p class="meta">Andy Sabrina Guerrier (she/her/elle)<br>Digital garden - <span lang="fr">Jardin numérique</span></p>
     </div>
     <nav aria-label="Document sections">
       <ul class="tabs" role="tablist" aria-label="Document pages">
         <li role="presentation"><button class="tab" role="tab" id="tab-1" aria-selected="true" aria-controls="page-1" data-target="page-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"/><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"/><path d="M5 21h14"/></svg>Sowing of Words</button></li>
         <li role="presentation"><button class="tab" role="tab" id="tab-2" aria-selected="false" aria-controls="page-2" data-target="page-2" tabindex="-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 11a2 2 0 1 1-4 0 4 4 0 0 1 8 0 6 6 0 0 1-12 0 8 8 0 0 1 16 0 10 10 0 1 1-20 0 11.93 11.93 0 0 1 2.42-7.22 2 2 0 1 1 3.16 2.44"/></svg>Healing Foodways</button></li>
+        <li role="presentation"><button class="tab" role="tab" id="tab-5" aria-selected="false" aria-controls="page-5" data-target="page-5" tabindex="-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h10v4H7z"/><path d="M8 7c0 1.5-3 2-3 5v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-6c0-3-3-3.500-3-5"/><path d="M5 13h14"/><path d="M9 17h.01M12.500 16.500h.01M15 18h.01"/></svg>Poetic Preserves</button></li>
         <li role="presentation"><button class="tab" role="tab" id="tab-3" aria-selected="false" aria-controls="page-3" data-target="page-3" tabindex="-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"/><path d="M8 6v8"/></svg>Climate Justice x Data Justice</button></li>
         <li role="presentation"><button class="tab" role="tab" id="tab-4" aria-selected="false" aria-controls="page-4" data-target="page-4" tabindex="-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z"/><path d="M16 8 2 22"/><path d="M17.488 15H9"/></svg>Other Verses</button></li>
       </ul>
     </nav>
+    <div class="compost-note">
+      <p class="subtitle" lang="fr">Mon cœur n’est pas seul à répandre des germinations narratives&nbsp;: les histoires semées ici sont cultivées dans un terreau de mémoire, nourri par un chœur de voix humaines et plus qu’humaines. Ce jardin numérique existe pour se tenir à l’écoute de présents à composter plutôt que de futurs à survivre&nbsp;: raconter ce qui persiste et fait germer la vie dans ce qu’on retourne à la Terre.</p>
+    </div>
   </header>
 
   <main id="main">
@@ -540,7 +551,7 @@
       </summary>
       <div class="box-content">
         <p>A <strong>Technical Submission to Environment and Climate Change Canada</strong> on the 2026–2029 Draft Federal Sustainable Development Strategy (FSDS), prepared with the Brain Climate &amp; Equity Collaborative (Brain-CE) in February 2026. The risk-based governance analysis was born from a knowledge collaboration with Dr Ingrid Waldron and the ENRICH Project. As part of the consultative process, the submission surfaces a structural observability gap where Implementation Strategy 1.4.1.4 ("Prevent Environmental Racism") intersects with infrastructure acceleration under the Building Canada Act, and proposes <em>Equity as Infrastructure</em> as the operational frame — with <em>Sentinel Intelligence</em> (community ground-truth as risk intelligence) and <em>Sovereign-by-Design</em> data architecture (OCAP® and CARE-aligned) as the means.</p>
-        <a href="#" class="continue-link" data-jump-tab="page-3">Continue reading — Climate Justice x Data Justice →</a>
+        <a href="#page-3" class="continue-link" data-jump-tab="page-3">Continue reading — Climate Justice x Data Justice →</a>
       </div>
     </details>
 
@@ -558,7 +569,10 @@
 
 <p>
   Led by <strong>Muskaan "Muse" Laroyia</strong>, Brain-CE Co-Lead, the workshop brought together fellows <strong>Erica Sharma</strong>, <strong>Harjot Kaur Brar</strong>, <strong>Maya Wood</strong>, <strong>Eva Salmon</strong>, and <strong>Daniela Oboh</strong> to explore narrative approaches to neuro-climate justice.
-</p>       <a href="[https://www.youtube.com/watch?v=Z-DyGvkU_cI](https://lnkd.in/p/g8gmdMvg)" target="_blank" rel="noopener"> <p>#StoriesForChange #PEACH26 </p> <a href="#" class="continue-link" data-jump-tab="page-2">Read the full story and see the art print →</a>
+</p>
+
+<p><a href="https://lnkd.in/p/gYcDpvRj" target="_blank" rel="noopener">#StoriesForChange #PEACH26</a></p>
+        <a href="#page-2" class="continue-link" data-jump-tab="page-2">Read the full story and see the art print →</a>
       </div>
     </details>
 
@@ -726,6 +740,222 @@
 
   </section>
 
+  <!-- =========================== PAGE 5: POETIC PRESERVES =========================== -->
+  <section role="tabpanel" id="page-5" aria-labelledby="tab-5" tabindex="0" class="recipes-page" hidden>
+
+    <header class="recipes-header">
+      <h2>Pickled Fables: A Jarful of Condiment Lore</h2>
+      <p class="byline">Inspired by Pikliz, Haiti’s Spicy Pickled Slaw — Andy Sabrina Guerrier (she/her/elle)</p>
+    </header>
+
+    <!-- Context note: edit freely -->
+    <section class="preamble" aria-labelledby="preserves-context">
+      <h3 id="preserves-context">Climate Resilience Leadership with How We Thrive</h3>
+      <p>These poetic preserves belong to my journey with How We Thrive and the Climate Resilience Leadership cohort, in the unceded ancestral territory of the Mi’kmaq. <a href="#page-1" data-jump-tab="page-1">“Reimagining Resilience”</a> tells another story from the same journey.</p>
+    </section>
+
+    <article class="recipe" aria-labelledby="fable-1">
+      <h3 id="fable-1" class="recipe-heading">Act I: Festive Julienne</h3>
+      <div class="verse">
+        <p>First on the wooden stage comes Green Cabbage,<br>
+        wearing a voluminous crinoline of veiny leaves,<br>
+        its crisp ruffles framing a jovial silhouette.</p>
+        <p>Yellow and Red Bell Pepper follow,<br>
+        in finely tailored bodices,<br>
+        but their bright charm is no match<br>
+        for the fresh stride of Green Pepper.<br>
+        Carrots glide in adorned with grated fringe,<br>
+        eager to waltz with a tart Lemon Wedge.</p>
+        <p>Red Onions roll in, unveiling blushing joy,<br>
+        for a dashing troop of Peppercorns caught their sight.</p>
+        <p>You see, Black Peppercorns paraded singleminded<br>
+        toward a ballet of Shallots —<br>
+        until spellbound by ruby shimmer, cast by Red Onions.</p>
+        <p>Now torn between romance and julienne,<br>
+        Many dance cards bear witness to plans Cupid has diced.</p>
+        <p>Trailing in the wake of hearts in disarray,<br>
+        another Cabbage sweeps in,<br>
+        their emerald skirt brushing past Scallions.</p>
+        <p>Soon, earthy passion<br>
+        meets the aromatic flair<br>
+        of Garlic and Thyme.</p>
+        <p>While savoury confidences trade,<br>
+        fiery guests of honour claim the spotlight.</p>
+        <p>Fashionably late,<br>
+        Scotch bonnets part the crowd,<br>
+        their spicy repartee setting the floor ablaze.</p>
+        <p>As the guests mingle and toss,<br>
+        some dazzle from the first step,<br>
+        while others wait for the pour of brine<br>
+        to lend them vinegary courage.</p>
+        <p>Cut! At the director’s cue —<br>
+        a dollop of chili mischief rewrites the plot.</p>
+        <p>No intrigue stirs the ballroom more<br>
+        than a dance of fire and crunch.</p>
+      </div>
+    </article>
+
+    <article class="recipe" aria-labelledby="fable-2">
+      <h3 id="fable-2" class="recipe-heading">Act II: Slaw Dance</h3>
+      <div class="verse">
+        <p>The brine ball changes tempo<br>
+        when a whisper of salt cues the tide<br>
+        of vinegar pouring in like moonlight.</p>
+        <p>The whole cast moves in seamless flow,<br>
+        through a layered dance of dips and turns.</p>
+        <p>As sentiments dissolve into condiment,<br>
+        the ballroom hushes for one breathless beat,<br>
+        not ready for the dance to end at the curtain call.</p>
+        <p>Confetti of applause rains down on the last note:<br>
+        Green Cabbage takes its final bow,<br>
+        the ruffled belle of the ball<br>
+        called back for an encore.</p>
+        <p>Pickled and preserved, the script of slaw<br>
+        charts a seasoned constellation:<br>
+        truly, stars burn brighter with tart twinkles<br>
+        of brine and time.</p>
+      </div>
+    </article>
+
+    <article class="recipe" aria-labelledby="fable-3">
+      <h3 id="fable-3" class="recipe-heading">Act III: Parsley Maybe</h3>
+      <div class="verse">
+        <p><em>Pikliz (pronounced peek-leez)</em><br>
+        <em>Classic pairing: crisp bannann peze, twice-pressed.</em></p>
+        <p>But suppose there is no fried plantain in sight.<br>
+        Suppose the kitchen is weary, the pantry half-empty,<br>
+        and a jar of pikliz brightens a shelf in your fridge.</p>
+        <p>Put a forkful on:<br>
+        Roasted potatoes or crisp accra</p>
+        <p>Or let it garnish:<br>
+        Eggs, scrambled or fried</p>
+        <p>You may even tuck it into:<br>
+        Any food fable that needs a twang of pickled flair.</p>
+        <p>Which brings us, inevitably, to the question that can rouse a kitchen—<br>
+        at least, my family's—<br>
+        faster, and hotter, than two fistfuls of habaneros:</p>
+        <p>Do you add chopped parsley to pikliz?</p>
+        <p>Reviews are decidedly mixed,<br>
+        a cheeky debate never settled.</p>
+        <p>A relative who shall remain anonymous insists,<br>
+        hand on the cutting board,<br>
+        that a scattering of fresh parsley<br>
+        “quiets” the heat.</p>
+        <p>"Herbal interference," scoffs the kitchen jury,<br>
+        since matriarchs eye any extra green<br>
+        like frivolous tassels:</p>
+        <p>“Why clutter a classic<br>
+        with uninvited fanfare?”</p>
+        <p>There is no accounting for taste when<br>
+        Haitian pickled slaw<br>
+        takes center stage.</p>
+        <p>My verdict: savour every fiery forkful of pikliz,<br>
+        A condiment meant to be shared<br>
+        In a feast of stories.</p>
+      </div>
+    </article>
+
+    <article class="recipe" aria-labelledby="guest-recipe">
+      <h3 id="guest-recipe" class="recipe-heading">A guest recipe</h3>
+      <p>Susan and Emily, thank you for warmly inviting a recipe to sit at the table in my place while I couldn't be there in person. Ours is a recent family remix that folds a spoonful of West African green pepper sauce into Haitian pikliz. I hope this sparks stories of folks making their own preserves to warm up taste buds when a meal calls for a little extra spice.</p>
+
+      <h4 class="remix-title">Family-Remixed Pikliz</h4>
+      <p class="descriptor">Makes about 1 jar (950 ml), though I may be an unreliable narrator when it comes to measuring. Eyeballing the ratios is half the fun.</p>
+
+      <div class="ingredients">
+        <h4>Ingredients</h4>
+        <ul>
+            <li><strong>3 cups</strong> green cabbage, thinly shredded or finely julienned</li>
+            <li><strong>1 cup</strong> carrots, grated or julienned</li>
+            <li><strong>½ cup</strong> red bell pepper, thinly sliced</li>
+            <li><strong>½ cup</strong> green or yellow bell pepper, thinly sliced</li>
+            <li><strong>½ cup</strong> red onion, thinly sliced</li>
+            <li><strong>2–3</strong> scallions (green onions), thinly sliced</li>
+            <li><strong>1–2</strong> shallots, thinly sliced</li>
+            <li><strong>2–3 cloves</strong> garlic, smashed or finely minced</li>
+            <li><strong>1–3</strong> Scotch bonnet or habanero peppers, thinly sliced</li>
+            <li><strong>1–2 tsp</strong> West African green pepper sauce (such as Ghanaian green <em>shito</em> or <em>kpakpo shito</em> paste; a recent addition for adventurous taste buds)</li>
+            <li><strong>3–4 sprigs</strong> fresh thyme (or ½ tsp dried thyme)</li>
+            <li><strong>1 tsp</strong> whole black peppercorns</li>
+            <li><strong>2–3</strong> whole cloves <em>(optional)</em></li>
+            <li><strong>1½ cups</strong> white distilled vinegar</li>
+            <li><strong>Juice of 1 fresh lime</strong> (or lemon)</li>
+            <li><strong>1–1½ tsp</strong> kosher or sea salt</li>
+            <li><em>(Optional, per family debate: 2 tbsp fresh parsley, finely chopped)</em></li>
+        </ul>
+      </div>
+
+      <div class="method">
+        <h4>Method</h4>
+        <ol>
+          <li><strong>Mix the vegetables:</strong> Toss cabbage, carrots, bell peppers, red onion, scallions, shallot, garlic, Scotch bonnet, green pepper sauce, thyme, peppercorns, and salt together in a large bowl.</li>
+          <li><strong>Pack the jar:</strong> Pack the mixture tightly into a clean glass jar, pressing down firmly so everything fits snugly with room at the top for liquid.</li>
+          <li><strong>Add the brine:</strong> Pour in the citrus juice and white vinegar until the vegetables are fully covered.</li>
+          <li><strong>Eat or chill:</strong> Ready to eat the same day for maximum crunch, or refrigerate in a sealed jar where the flavours meld and mellow over time.</li>
+        </ol>
+      </div>
+
+      <div class="method">
+        <h4>Storage &amp; Tips</h4>
+        <ul>
+          <li><strong>In the fridge:</strong> Lasts several weeks in a sealed glass jar, provided the vegetables remain covered by the brine.</li>
+          <li><strong>Keep the leftover brine:</strong> Once the slaw is gone, the spiced vinegar turns into delicious dressings with a splash of olive oil.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="recipe" aria-labelledby="fable-epilogue" lang="fr">
+      <h3 id="fable-epilogue" class="recipe-heading">Épilogue: Mémoire râpée</h3>
+      <div class="verse">
+        <p>Ce dimanche,<br>
+        j’ai commis un impair,<br>
+        enfreint le code gourmand.</p>
+        <p>Un plateau de pikliz trônait sur la table,<br>
+        mais sous les effluves de <em lang="ht">fritay</em>,<br>
+        j'ai délaissé la chorégraphie<br>
+        des us et coutumes<br>
+        pour le sprint de la fourchette.</p>
+        <p>J’ai dégusté des <em lang="ht">bannann peze</em> sans cérémonie,<br>
+        passant tout près de me brûler le palais<br>
+        sur ces trésors dorés,<br>
+        croustillants à souhait.</p>
+        <p>Mon appétit m’ayant trahi,<br>
+        j’ai oublié d’agrémenter<br>
+        chacune de mes bouchées<br>
+        d’une pincée de pikliz.</p>
+        <p>À l’heure de la corvée de vaisselle,<br>
+        une question a commencé à mousser<br>
+        entre mes mains :</p>
+        <p>serais-je capable de reproduire<br>
+        la recette de ma mère ?</p>
+        <p>Cette partition héritée<br>
+        d’une virtuose des saveurs ?<br>
+        Oui, je l’écris, je le crois,<br>
+        quand je ferme les yeux,<br>
+        mes souvenirs écartent les rideaux<br>
+        de ma mémoire émincée.</p>
+        <p>Comme si la râpeuse savonnée<br>
+        pouvait remonter le temps,<br>
+        faire revenir chaque geste,<br>
+        chaque parfum,<br>
+        chaque note<br>
+        vouée à habiter<br>
+        mes avenirs nourriciers.</p>
+      </div>
+    </article>
+
+    <p class="closing"><strong>All yours: a celebration of food, nourishing memory and future alike. From my table to yours.</strong><br>
+    - Andy Sabrina</p>
+    <p class="closing">I live and create on the unceded, unsurrendered Territory of the Anishinaabe Algonquin Nation.<br>
+    <span lang="fr">Je vis et crée sur le territoire non cédé et non abandonné de la Nation algonquine anishinaabe.</span></p>
+
+    <h3 class="recipe-heading">Author’s note</h3>
+    <p>The recipe for pikliz was written as a feast of verses, meant to invite readers into a choreography of anticipation rather than a set of instructions. Within a universe of poetic preserves, ingredients wander beyond the cutting board into an imaginative landscape shaped by Haitian culinary heritage, contemporary Afrodescendant gastronomies, and the stories carried between them. Much like the talking creatures of fables, the ensemble cast inhabits a whimsical world where meanings, memories, and relationships are preserved and transformed through acts of gathering, sharing, and retelling.</p>
+
+    <p style="margin-top: 26px;"><a href="#page-1" data-jump-tab="page-1">← Back to Sowing of Words</a></p>
+
+  </section>
+
   <!-- =========================== PAGE 3: CLIMATE JUSTICE X DATA JUSTICE =========================== -->
   <section role="tabpanel" id="page-3" aria-labelledby="tab-3" tabindex="0" hidden>
 
@@ -737,7 +967,7 @@
 
     <p>Brain-CE shared the technical submission here: <a href="https://lnkd.in/p/gGTPsyUg" rel="noopener">https://lnkd.in/p/gGTPsyUg</a>.</p>
 
-    <p style="margin-top: 26px;"><a href="#" data-jump-tab="page-1">← Back to Sowing of Words</a></p>
+    <p style="margin-top: 26px;"><a href="#page-1" data-jump-tab="page-1">← Back to Sowing of Words</a></p>
 
   </section>
 
@@ -781,14 +1011,14 @@
 
     <p>In “Caged Bird,” Maya Angelou writes of clipped wings and bound feet, and still the bird’s throat opens to sing. The caged canary, cast as a sentinel with the coal mine as the stage of its fate, had song and breath held captive by toxic air. What the two birdsongs share is the spatial reality of a confined space: a song one would expect to match the expansiveness of the skies first meets the bars of a cage or the invisible clutches of poisonous air. Immobilized bodies are not thereby silenced; the testimonies carried in song can cross time and space when voices are couples to choruses.</p>
 
-    <p>In many African and Afro-diasporic musical traditions, the chorus may answer a solo, start before the soloist has finished,sustain a refrain while another voice improvises, or layer voices in different rhythmic positions. Under chattel slavery, slave codes banned drums and horns to repress the capacity of enslaved people to communicate, organize, and sustain a collective life. The 1688 Slave Code of Barbados, for example, penalized owners who did not search enslaved people's houses weekly and burn any "Drums, Horns, or other loud Instruments." South Carolina's slave code used the same wording, "the using or keeping of drums, horns, or other loud instruments" (Sullivan, 2019; Jennings, 2016). The planters justified the ban by pointing to the threat of uprisings, and the ban served retribution and prevention at once.</p>
+    <p>Under chattel slavery, slave codes banned drums and horns to repress the capacity of enslaved people to communicate, organize, and sustain a collective life. Enslaved Africans used rhythm to carry messages that Europeans could not decode, and British colonies in the Caribbean and Africa imposed bans of their own (Sanghavi, 2025, p. 183). South Carolina’s 1740 act, passed after the Stono Rebellion of 1739 (Sullivan, 2019), targeted the “using or keeping of drums, horns, or other loud instruments, which may call together or give sign or notice to one another of their wicked designs and purposes” (An Act for the Better Ordering, 1740, § XXXVI). Any master, owner or overseer who allowed enslaved people to beat drums or blow horns was fined.</p>
 
     <p>Narratives of Black communal life as incipient threat to slavery
- reveal the power of the prohibited instrument of storytelling: the drum was outlawed for its capacity to assemble dispersed kin and harmonize clandestine communication with community life. And yet, through rhythm fostered by hands and feet in lieu of drums, and movement choreographed to resemble worship rather than prohibited dancing, enslaved communities met in praise houses, homes, and barns, to form ring shouts.</p>
+ reveal the power of the prohibited instrument of storytelling: the drum was outlawed for its capacity to assemble dispersed kin and harmonize clandestine communication with community life. And yet, through rhythm fostered by hands and feet in lieu of drums, enslaved communities met in praise houses and homes to form ring shouts (Rosenbaum, 2017, p. 9).</p>
 
-    <p>The collective practice blended ancestral memory with the need for mediums to re-story what had to be encoded: tacit knowledge, what could not be said aloud, the names that had no public record, and the grief that had no sanctioned place. Here, re-storying meant relocating storytelling into renewed forms of belonging shown through how people gathered rather than what they said . Africans displaced by the Atlantic slave trade and dispossessed of their instruments, their languages, and their public rites turned to body percussion—hand claps, foot stomps, shuffling steps—and small instruments like bones and tambourines to take on the resonance of prohibited drums.</p>
+    <p>The collective practice blended ancestral memory with the need for mediums to re-story what had to be encoded: tacit knowledge, what could not be said aloud, the names that had no public record, and the grief that had no sanctioned place. Here, re-storying meant relocating storytelling into renewed forms of belonging shown through how people gathered rather than what they said . Africans displaced by the Atlantic slave trade and dispossessed of their instruments, their languages, and their public rites turned to body percussion—hand claps, foot stomps, shuffling steps—to take on the resonance of prohibited drums.</p>
 
-    <p>With a counter-clockwise formation of shufflers serving as a stage of musical resistance, the roles and scripts of the ring shouts were brought to life through alternation between caller and chorus: a songster called out the leading line, the basers as the responding chorus answered with overlapping counter-refrains, and a stick-man struck the wooden floor (Rosenbaum, 2017). Shouters keep their feet low by gliding them in a shuffle instead of lifting them into a dance step.</p>
+    <p>With a counter-clockwise formation of shufflers serving as a stage of musical resistance, the roles and scripts of the ring shouts were brought to life through alternation between caller and chorus: a songster called out the leading line, the basers as the responding chorus answered in call-and-response, and a stick-man struck the wooden floor. Because drums were generally forbidden to enslaved people, the stick turned the church or praise house into a resonant chamber (Rosenbaum, 2017, p. 7). Shouters keep their feet low by gliding them in a shuffle instead of lifting them into a dance step.</p>
 
     <p>Rhythmic storytelling moves along a continuum from cipher to cypher: a cipher encodes what cannot safely be said; a cypher gathers voices to receive, answer, and retell it. In each, narrative transforms isolated knowledge into a collective account capable of warning, mourning, and mobilizing.</p>
 
@@ -846,6 +1076,8 @@
 
     <h3>References</h3>
 
+    <p>An Act for the Better Ordering and Governing Negroes and Other Slaves in This Province. (1740). In J. F. Grimké (Ed.), <em>The public laws of the state of South-Carolina, from its first establishment as a British province down to the year 1790</em> (pp. 163–175). Philadelphia, 1790. Laws of Enslavement and Freedom in the Anglo-Atlantic World. <a href="https://slaveryandfreedomlaws.lib.unb.ca/laws/253" rel="noopener">https://slaveryandfreedomlaws.lib.unb.ca/laws/253</a></p>
+
     <p>Angelou, M. (1994). Caged bird. In <em>The complete collected poems of Maya Angelou</em>. Random House.</p>
 
  
@@ -858,8 +1090,12 @@
 
  
 
-    <p>Rosenbaum, A. (2017). <em>Spirituals &amp; shout songs from the Georgia coast</em> [Liner notes]. In <em>Spirituals &amp; shout songs from the Georgia coast</em> [Album]. Smithsonian Folkways. <a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40214.pdf" rel="noopener">https://folkways-media.si.edu/docs/folkways/artwork/SFW40214.pdf</a></p>
-    <p style="margin-top: 26px;"><a href="#" data-jump-tab="page-1">← Back to Sowing of Words</a></p>
+    <p>Rosenbaum, A. (2017). [Liner notes for the album <em>Spirituals &amp; shout songs from the Georgia coast</em>, by The McIntosh County Shouters]. Smithsonian Folkways Recordings. <a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40214.pdf" rel="noopener">https://folkways-media.si.edu/docs/folkways/artwork/SFW40214.pdf</a></p>
+
+    <p>Sanghavi, A. (2025). Giving rap a chance: The cultural policing and consequences of the suppression of rap music in England in the twenty-first century. <em>Journal of Law and Society</em>, <em>52</em>(2), 181–203. <a href="https://doi.org/10.1111/jols.12532" rel="noopener">https://doi.org/10.1111/jols.12532</a></p>
+
+    <p>Sullivan, J. J. (2019, November 19). Talking drums. <em>Oxford American</em>, (107). <a href="https://oxfordamerican.org/magazine/issue-107/talking-drums" rel="noopener">https://oxfordamerican.org/magazine/issue-107/talking-drums</a></p>
+    <p style="margin-top: 26px;"><a href="#page-1" data-jump-tab="page-1">← Back to Sowing of Words</a></p>
 
   </section>
 
@@ -924,6 +1160,8 @@
   const hashAliases = {
     '#healing-foodways': 'page-2',
     '#recipes-of-memories': 'page-2',
+    '#poetic-preserves': 'page-5',
+    '#pickled-fables': 'page-5',
     '#climate-justice': 'page-3',
     '#climate-justice-x-data-justice': 'page-3',
     '#other-verses': 'page-4',
