@@ -92,7 +92,12 @@
   .subtitle { margin: 0; color: var(--ink-soft); font-size: 15px; max-width: 70ch; }
   .meta { margin-top: 16px; font-size: 13px; color: var(--ink-mute); font-family: var(--font-mono); }
 
-  .compost-note { grid-column: 1 / -1; }
+  @media (min-width: 821px) {
+  .site-header { grid-template-rows: auto 1fr; }
+  .site-header > div:first-child { grid-row: 1 / span 2; }
+  .compost-note { grid-column: 2; align-self: end; margin-bottom: 14px; }
+  }
+  .compost-note .subtitle { color: var(--ink); }
 
   /* Navigation */
   .tabs {
@@ -433,8 +438,7 @@
     color: var(--ink-mute); font-style: italic; max-width: 64ch;
   }
   .recipes-page .preamble {
-    margin-bottom: 36px; padding-bottom: 24px;
-    border-bottom: 1px solid var(--rule-soft);
+  margin-bottom: 0; padding-bottom: 0;
   }
   .recipes-page .preamble h3 {
     margin: 0 0 14px; font-family: var(--font-mono); font-size: 12px;
